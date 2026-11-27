@@ -72,7 +72,7 @@
       } else {
         // Wrong password
         if (gateError) {
-          gateError.textContent = "Oops! That's not the secret key 💕 Try again.";
+          gateError.textContent = "SORRY , YOU CAN'T ACCESS THIS SITE, THE PASSWORD IS CHANGED";
           gateError.classList.add('show');
         }
 

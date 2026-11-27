@@ -6,7 +6,7 @@
  */
 window.HER_CONFIG = {
   // Entrance password required before landing page
-  ENTRY_PASSWORD: "GB13789",
+  ENTRY_PASSWORD: "NOACCESS",
 
   // Page 2: Our Story timeline chapters
   CHAPTERS: [

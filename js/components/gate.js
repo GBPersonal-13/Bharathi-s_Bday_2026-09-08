@@ -23,7 +23,7 @@
     initialized = true;
 
     var config = window.HER_CONFIG || {};
-    var correctPassword = (config.ENTRY_PASSWORD || "GB13789").trim();
+    var correctPassword = (config.ENTRY_PASSWORD || "NOACCESS").trim();
 
     // Check if session is already unlocked
     var isAlreadyUnlocked = false;
